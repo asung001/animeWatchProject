@@ -2,6 +2,8 @@ import axios from 'axios';
 
 const BASEURL = 'https://anilibria.top/api/v1/anime';
 
+// Anime catalog 
+
 export const fetchAnimes = async (
     limit = '', 
     selectedGenres = '', 
