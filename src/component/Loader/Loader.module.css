@@ -1,0 +1,28 @@
+.my__loader {
+    position: absolute;
+    height: 2px;
+    width: 900px;
+    left: 0;
+    overflow: hidden;
+}
+
+.my__loader__stick {
+    animation: loaderAn infinite 4s;
+    width: 900px;
+    position: absolute;
+    background-color: blue;
+    height: 2px;
+}
+
+@keyframes loaderAn {
+    0% {
+        left: -50px;
+        width: 0px;
+    } 50% {
+        left: 900px;
+        width: 800px;
+    } 100% {
+        left: -150px;
+        width: 0px;
+    }
+}

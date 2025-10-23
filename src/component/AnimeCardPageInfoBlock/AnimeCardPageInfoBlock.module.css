@@ -1,0 +1,32 @@
+@font-face {
+    font-family: "RobotoRegular";
+    src: url(../../assets/fonts/RobotoRegular.ttf);
+}
+
+.anime__card__info__info__block__btn {
+    margin-right: 10px;
+    height: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 5px;
+    border-radius: 6px;
+    border: 1px solid #453281;
+    cursor: default;
+    color: #ffffffbb;
+    margin-bottom: 7px;
+}
+
+.anime__card__info__info__block__btn__age {
+    margin-right: 10px;
+    height: 27px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 5px;
+    border-radius: 6px;
+    border: 1px solid #813236cc;
+    cursor: default;
+    color: #ffffffbb;
+}
+

@@ -1,0 +1,51 @@
+.watch__anime__content {
+    display: flex;
+    justify-content: center;
+}
+
+.watch__anime__name {
+    position: absolute;
+}
+
+.anime__player {
+    margin-top: 100px;
+}
+
+.title__episodes {
+    width: 1062.5px;
+    height: 50px;
+    position: absolute;
+    bottom: -70px;
+    display: flex;
+    align-items: center;
+}
+
+.title__episode {
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    border-radius: 6px;
+    margin-right: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    border: 1px solid #fff;
+}
+
+
+
+.title__episode__selected {
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    border-radius: 6px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.title__episode__selected:hover {
+    background-color: #4e4e4e7e;
+}

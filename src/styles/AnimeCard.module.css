@@ -1,0 +1,240 @@
+@font-face {
+    font-family: "RobotoBold";
+    src: url(../assets/fonts/RobotoBold.ttf);
+}
+
+@font-face {
+    font-family: "RobotoLigth";
+    src: url(../assets/fonts/RobotoLigth.ttf);
+}
+
+@font-face {
+    font-family: "RobotoItalic";
+    src: url(../assets/fonts/RobotoItalic.ttf);
+}
+
+@font-face {
+    font-family: "RobotoRegular";
+    src: url(../assets/fonts/RobotoRegular.ttf);
+}
+
+@font-face {
+    font-family: "RobotoCondensed";
+    src: url(../assets/fonts/RobotoCondensed.ttf);
+}
+
+.anime__card__content {
+    display: flex;
+}
+
+.anime__selected__title__poster {
+    width: 300px;
+    height: 430px;
+    border-radius: 8px;
+    margin-top: 22px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.anime__card__side__info {
+    margin-top: 15px;
+    padding: 0px 15px 15px 15px;
+    width: 600px;
+}
+
+.anime__card__name {
+    font-size: 30px;
+    color: #ffffffce;
+    height: 78px;
+}
+
+.anime__description {
+    font-size: 15px;
+    color: #ffffffbb;
+    max-height: 160px;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.anime__card__side__info__info {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.watch__btn {
+    width: 175px;
+    height: 30px;
+    color: #fff;
+    background-color: #49317c;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.watch__btn:hover {
+    background-color: #301e57;
+}
+
+.anime__title__genres {
+    position: absolute;
+    top: 370px;
+}
+
+.anime__card__side__info__info__info {
+    top: 317px;
+    position: absolute;
+}
+
+.anime__card__side__info__info__info__text__grey {
+    display: flex;
+    color: #ffffffc5;
+    margin-bottom: 7px;
+}
+
+.anime__card__side__info__info__info__text {
+    color: #ffffffb6;
+    margin-left: 3px;
+    font-family: 'RobotoBold';
+}
+
+.anime__card__name__org {
+    font-size: 13px;
+    margin-left: 2px;
+    color: #b8b8b8;
+    margin-top: 5px;
+}
+
+.pizda__name {
+    font-size: 22px;
+    width: 100%;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; 
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis; 
+    max-height: 100px; 
+    line-height: 30px;
+    hyphens: auto; 
+    overflow-wrap: break-word; 
+    cursor: pointer;
+}
+
+.anime__card__side__titles {
+    width: 310px;
+    max-height: 825px;
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+    overflow-y: scroll;
+    padding-right: 5px;
+    padding-bottom: 5px;
+}
+
+.anime__card__side__title {
+    width: 140px;
+    margin-bottom: 7px;
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+}
+
+.anime__card__side__title__poster {
+    width: 100%;
+    opacity: 0.8;
+    animation: aaa2 0.1s forwards;
+    user-select: none;
+}
+
+.anime__card__side__title__poster__hidden {
+    width: 100%;
+    animation: aaa 0.1s forwards;
+}
+
+@keyframes aaa {
+    from {
+        opacity: 0.8;
+    }
+    to {
+        opacity: 0.25;
+    }
+}
+
+@keyframes aaa2 {
+    from {
+        opacity: 0.25;
+    }
+    to {
+        opacity: 0.8;
+    }
+}
+
+.anime__card__side__title__info {
+    top: 0;
+    width: 100%;
+    justify-content: center;
+    height: 200px;
+    padding: 10px 4px;
+    text-align: center;
+    position: absolute;
+}
+
+.anime__card__side__title__info__bottom {
+    position: absolute;
+    bottom: 20px;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 40px;
+    left: 0;
+}
+
+.anime__card__side__title__info__qwe {
+    top: 0;
+    width: 100%;
+    justify-content: center;
+    height: 200px;
+    padding: 10px 4px;
+    text-align: center;
+    position: absolute;
+    opacity: 0;
+}
+
+.pizda {
+    display: -webkit-box;
+    -webkit-line-clamp: 6; 
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis; 
+    line-height: 20px;
+    hyphens: auto; 
+    overflow-wrap: break-word; 
+}
+
+.anime__selected__title__poster__full {
+    position: absolute;
+    margin-left: 350px;
+    margin-top: 55px;
+    width: 40%;
+    z-index: 283482348324832;
+    border-radius: 6px;
+    user-select: none;
+}
+
+.hide__background {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.705);
+    width: 200vh;
+    height: 100vh;
+    left: -350px;
+    top: -60px;
+    z-index: 28348234832483223342;
+}

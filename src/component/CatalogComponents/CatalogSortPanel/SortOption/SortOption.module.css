@@ -1,0 +1,15 @@
+.sort__option__btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 34px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: transparent;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.sort__option__btn:hover {
+    background-color: #ffffff13;
+}

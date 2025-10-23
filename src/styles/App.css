@@ -1,0 +1,160 @@
+@font-face {
+    font-family: "RobotoBold";
+    src: url(../assets/fonts/RobotoBold.ttf);
+}
+
+@font-face {
+    font-family: "RobotoLigth";
+    src: url(../assets/fonts/RobotoLigth.ttf);
+}
+
+@font-face {
+    font-family: "RobotoItalic";
+    src: url(../assets/fonts/RobotoItalic.ttf);
+}
+
+@font-face {
+    font-family: "RobotoRegular";
+    src: url(../assets/fonts/RobotoRegular.ttf);
+}
+
+@font-face {
+    font-family: "RobotoCondensed";
+    src: url(../assets/fonts/RobotoCondensed.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "RobotoRegular";
+    font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+  outline: none;
+}
+
+ul {
+    list-style: none;
+}
+
+body, html {
+    background-color: #000000;
+    color: #fff;
+}
+
+#root {
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    width: 1250px;
+    position: relative;
+    margin-top: 60px;
+}
+
+.content__anime {
+    display: flex;
+    flex-wrap: wrap;
+    width: 900px;
+    margin-top: 100px;
+}
+
+.qwe {
+    width: 1000px;
+    height: 10px;
+    z-index: 999999;
+    position: absolute;
+    bottom: 0;
+}
+
+.catalog__header {
+    position: absolute;
+    top: 50px;
+    width: 900px;
+    height: 100px;
+    margin-left: 20px;
+}
+
+.catalog__search__title__input {
+    position: absolute;
+    top: 10px;
+    width: 880px;
+    height: 30px;
+    border: 1px solid #453281;
+    border-radius: 4px;
+    padding-left: 25px;
+    background-color: transparent;
+    color: #ffffffbe;
+    outline: none;
+}
+
+.catalog__sort__btn {
+    position: absolute;
+    top: -30px;
+    right: 20px;
+    border: 1px solid #443281d3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 28px;
+    border-radius: 4px;
+    padding: 0px 24px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.catalog__sort__window {
+    background-color: #181a1b;
+    right: 20px;
+    position: absolute;
+    z-index: 99999999999999;
+    padding: 5px;
+    animation: hiddenSort2 0.1s forwards;
+    opacity: 0;
+}
+
+.catalog__sort__window__hidden {
+    background-color: #1c1f21;
+    right: 20px;
+    position: absolute;
+    z-index: 99999999999999;
+    padding: 5px;
+    animation: hiddenSort 0.1s forwards;
+    visibility: visible;
+}
+
+@keyframes hiddenSort {
+    from {
+        opacity: 1;
+        top: 0px;
+    }
+    to {
+        opacity: 0;
+        visibility: hidden;
+        top: 15px;
+    }
+}
+
+@keyframes hiddenSort2 {
+    from {
+        opacity: 0;
+        top: 15px;
+    }
+    to {
+        opacity: 1;
+        top: 0px;
+        visibility: visible;
+    }
+}
+.cont {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+

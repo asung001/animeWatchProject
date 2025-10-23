@@ -1,0 +1,70 @@
+.anime__title {
+    width: 180px;
+    margin-bottom: 25px;
+    justify-content: center;
+}
+
+.anime__title:nth-child(1n) {
+    margin-left: 0px;
+}
+
+.anime__title__poster {
+    width: 160px;
+    cursor: pointer;
+    margin-left: 20px;
+    border-radius: 6px;
+    user-select: none;
+    background-color: black;
+    border: none;
+}
+
+.btn {
+    position: fixed;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+}
+
+.catalog__title__name {
+  width: 160px;
+  margin-left: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis; 
+  max-height: 100px; 
+  line-height: 20px;
+  hyphens: auto; 
+  overflow-wrap: break-word; 
+  cursor: pointer;
+  transition: 0.15s;
+  text-decoration: none;
+}
+
+.catalog__title__name:hover {
+    color: #654ab4;
+}
+
+.catalog__title__type {
+    width: 160px;
+    margin-left: 20px;
+    font-size: 13px;
+    color: #a7a7a7;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.loader__title__catalog {
+    width: 165px;
+    height: 232px;
+    cursor: pointer;
+    margin-left: 20px;
+    background-color: #000000;
+    position: absolute;
+}
+
+.dsfsdf {
+    opacity: 0;
+}
+
